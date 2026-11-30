@@ -8,4 +8,4 @@
         public DateTime DataNacimento { get; set; }
         public string CPF { get; set; }
     }
-]
+}
